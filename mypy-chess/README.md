@@ -1,0 +1,3 @@
+# mypy-chess
+
+A chess game - fully built using local AI.....
